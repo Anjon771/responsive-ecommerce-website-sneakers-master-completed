@@ -1,50 +1,60 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<head>
+<script>document.documentElement.classList.add("js")</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laces | Open the box</title>
+<meta name="description" content="A sneaker shop page where a shoe box opens as you scroll, with eleven pairs, sizes and a basket.">
+<link rel="icon" href="img/main.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#main">Laces</a>
+  <nav aria-label="Main"><a href="#make">The box</a><a href="#menu">Sneakers</a><a href="#about">Break in</a><a href="#find">Sizes</a></nav>
+  <button id="open" type="button"></button>
+</div></header>
+<main id="main">
+<section class="hero" id="hero"><div class="stage">
+<div class="floor" aria-hidden="true"></div>
+  <h1><span><i>Fresh out</i></span> <span><i>of the box</i></span></h1>
+  <div class="prod"><img src="img/main.webp" alt="A grey and orange knitted sneaker" width="1022" height="512"></div>
+  <div class="say"><p>Eleven pairs, all sizes, and that new shoe smell.</p><a class="btn" href="#menu">See the sneakers</a></div>
+</div></section>
 
-        <!-- ===== CSS ===== -->
-        <link rel="stylesheet" href="">
+<section class="make" id="make"><div class="pin"><div class="wrap two">
+  <div class="show" aria-hidden="true"><svg viewBox="0 0 600 600"><path d="M96 372H504V420H96Z" fill="#160f33"/><g id="paper"><path d="M116 400l40-90 50 52 44-78 56 74 50-70 44 72 60-58 24 98Z" fill="#fff"/><path d="M116 400l60-54 60 36 70-48 66 50 60-44 52 60Z" fill="#dcd5f7"/></g><g id="shoe"><image href="img/main.webp" x="-180" y="-92" width="360" height="184"/></g><path d="M84 396H516V566Q516 580 502 580H98Q84 580 84 566Z" fill="#ff6a2b"/><path d="M84 396H516V420H84Z" fill="#d94f14"/><text x="300" y="518" text-anchor="middle" font-family="Head" font-size="46" fill="#1d1440">Laces</text><g id="lid"><path d="M70 336H530V398Q530 408 520 408H80Q70 408 70 398Z" fill="#1d1440"/><path d="M70 336H530V350H70Z" fill="#3b2d73"/></g></svg></div>
+  <div><h2>The box</h2><ol id="steps">
+    <li><h3>Lift the lid</h3><p>Slowly. You only do this once per pair.</p></li>
+    <li><h3>Move the paper</h3><p>Keep it. It is good for wet shoes later.</p></li>
+    <li><h3>There it is</h3><p>Clean sole, straight laces, no history.</p></li>
+    <li><h3>Turn it around</h3><p>Look at the heel. Then put them on.</p></li>
+  </ol></div>
+</div></div></section>
 
-        <!-- ===== BOX ICONS ===== -->
-        
+<section class="menu" id="menu"><div class="wrap"><h2 class="rise">Sneakers</h2><div id="filter" role="group" aria-label="Filter"></div><ul id="list"></ul></div></section>
 
-        <title>Responsive Ecommerce Website Sneakers</title>
-    </head>
-    <body>
-
-        <!--===== HEADER =====-->
-        
-
-        <main class="l-main">
-            <!--===== HOME =====-->
-            
-
-            <!--===== FEATURED =====-->
-            
-
-            <!--===== COLLECTION =====-->
-            
-
-            <!--===== WOMEN SNEAKERS =====-->
-            
-
-            <!--===== OFFER =====-->
-            
-
-            <!--===== NEW COLLECTION =====-->
-            
-
-            <!--===== NEWSLETTER =====-->
-            
-        </main>
-
-        <!--===== FOOTER =====-->
-        
-
-        <!--===== MAIN JS =====-->
-        <script src=""></script>
-        
-    </body>
+<section class="about" id="about"><div class="wrap two">
+  <div><h2 class="rise">Give them three days</h2><p class="rise">Wear them at home first, with thick socks. Then to the shop. Then everywhere.</p><p class="rise">They stretch a little. So will your patience.</p></div>
+  <div class="pic2 rise"><img src="img/leg2.webp" alt="Legs walking in dark sneakers with red soles" width="743" height="716" loading="lazy"></div>
+</div></section>
+<section class="info" id="find"><div class="wrap two">
+  <div class="pic2 rise"><img src="img/pair.webp" alt="A pair of tan knitted sneakers" width="1000" height="714" loading="lazy"></div>
+  <div><h2 class="rise">Between two sizes?</h2><p class="rise">Take the bigger one. Knit shoes sit close, and feet grow by the evening.</p><p class="rise"><a class="btn" href="#menu">Find your pair</a></p></div>
+</div></section>
+</main>
+<footer>
+<p class="word" aria-hidden="true" style="font-size:min(22vw,355px)"><span style="--i:0">L</span><span style="--i:1">a</span><span style="--i:2">c</span><span style="--i:3">e</span><span style="--i:4">s</span></p><div class="wrap foot"><p>Double knot. Trust us.</p>
+  <p>This is a demo website. Prices and orders are examples.<br>Redesigned by <a href="https://github.com/Anjon771">Anjon</a></p>
+</div></footer>
+<dialog id="cart" aria-labelledby="ct"><h2 id="ct">Your basket</h2><ul id="rows"></ul>
+  <p class="total"><span>Total</span><span id="sum"></span></p>
+  <div class="acts"><button class="btn" id="pay" type="button">Place order</button><button id="shut" type="button">Close</button></div>
+  <p id="done" role="status"></p></dialog>
+<script src="data.js"></script>
+<script src="shop.js"></script>
+<script src="motion.js"></script>
+</body>
 </html>
